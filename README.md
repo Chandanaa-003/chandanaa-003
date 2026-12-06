@@ -3,8 +3,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 Aspiring Full Stack Developer | AI Enthusiast | Open-Source Contributor | Lifelong Learner
 
-
-## 👩‍💻 About Me
+👩‍💻 About Me
 
 Hey! I'm Chandana, a Computer Science Engineering student and an aspiring Full Stack Developer who loves turning ideas into real-world applications.
 
@@ -29,8 +28,7 @@ I believe in learning by building, improving through challenges, and growing one
 * 🌍  I'm based in india
 * ✉️  You can contact me at [techchandana28@gmail.com](mailto:techchandana28@gmail.com)
 * 👥  I'm looking to collaborate on open source contribution
-
-### Badges
+ Badges
 
 <b>My GitHub Stats</b>
 
