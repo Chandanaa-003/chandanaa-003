@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Chandana
+ Hi there! 👋 I'm Chandana
 
 ### 💻 Aspiring Full Stack Developer | AI Enthusiast | Open-Source Contributor
 
@@ -47,8 +47,6 @@ I enjoy developing web applications, experimenting with AI, and turning creative
 - GitHub: [@Chandanaa-003](https://github.com/Chandanaa-003)
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/chandana-70216232b/)
 - Email: [techchandana28@gmail.com](mailto:techchandana28@gmail.com)
-
----
 
 ⭐ *"Learning, building, breaking, fixing, and repeating."*
 
