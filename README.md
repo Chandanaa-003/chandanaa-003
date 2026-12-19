@@ -16,7 +16,7 @@ I enjoy developing web applications, experimenting with AI, and turning creative
 - 💬 Ask me about Python, Java, React, FastAPI, and Web Development.
 - 🎯 My goal is to build impactful products and become a better developer every day.
 
-### 🛠️ Tech Stack
+ 🛠️ Tech Stack
 
 **Languages**
 - C | Java | Python | JavaScript | TypeScript
